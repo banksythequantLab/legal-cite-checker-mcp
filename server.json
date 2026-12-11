@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.banksythequantLab/legal-cite-checker",
+  "title": "Legal Cite Checker",
+  "description": "Checks every case citation in a legal brief against real case law. Pay per check with x402 USDC.",
+  "repository": {
+    "url": "https://github.com/banksythequantLab/legal-cite-checker-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://cite.nota.lawyer",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cite.nota.lawyer/mcp"
+    }
+  ]
+}
