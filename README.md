@@ -1,5 +1,7 @@
 # Legal Cite Checker (MCP server)
 
+[![Agent Phonebook](https://directory.banksyai.com/badge/cite-nota-lawyer-legal-cite-checker-mcp.svg)](https://directory.banksyai.com/a/cite-nota-lawyer-legal-cite-checker-mcp)
+
 A hosted MCP server that checks every case citation in a legal brief against real case law, so AI-drafted
 briefs don't cite cases that don't exist.
 
